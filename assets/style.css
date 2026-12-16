@@ -39,7 +39,7 @@ p{margin:0}
 /* المقدمة */
 .hero{padding:clamp(2.2rem,6vw,3.8rem) 0 2rem}
 .eyebrow{margin:0 0 .8rem;font-size:.79rem;font-weight:600;color:var(--accent)}
-.hero h1{font-size:clamp(1.85rem,5.2vw,3rem);max-width:30ch}
+.hero h1{font-size:clamp(1.85rem,5.2vw,3rem);max-width:30ch;overflow-wrap:break-word}
 .lead{margin-top:1rem;font-size:1.06rem;color:var(--ink-2);max-width:54ch}
 
 /* عناوين الأقسام */
@@ -72,7 +72,7 @@ h2.sec{font-size:1.12rem;margin:2.6rem 0 .85rem}
 .page{padding:1.5rem 0 2.5rem}
 .back{display:inline-block;margin-bottom:1.5rem;font-size:.87rem;color:var(--muted);text-decoration:none}
 .back:hover{color:var(--accent)}
-.page h1{font-size:clamp(1.75rem,4.8vw,2.6rem)}
+.page h1{font-size:clamp(1.75rem,4.8vw,2.6rem);overflow-wrap:break-word}
 .page .lead{margin-top:.6rem;font-size:1.06rem}
 
 .get{
@@ -109,16 +109,34 @@ h2.sec{font-size:1.12rem;margin:2.6rem 0 .85rem}
 }
 
 /* معرض الشاشات */
-.gallery{margin-top:2.4rem}
+.gallery{margin:1.4rem 0 1.9rem}
 .shots{
-  display:grid;grid-template-columns:repeat(auto-fill,minmax(8rem,1fr));
-  gap:.8rem;max-width:44rem;
+  display:flex;gap:.7rem;overflow-x:auto;
+  padding-bottom:.5rem;scroll-snap-type:x mandatory;
 }
 .shot{
-  margin:0;padding:3px;
+  flex:0 0 46%;margin:0;padding:3px;scroll-snap-align:start;
   border:1px solid var(--line);border-radius:12px;background:#fff;
 }
 .shot img{width:100%;height:auto;border-radius:9px;display:block}
+@media(min-width:44rem){
+  .shots{
+    display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:.7rem;max-width:30rem;overflow:visible;padding-bottom:0;
+  }
+  .shot{flex:none}
+}
+
+/* عنّي */
+.about{margin-top:3.1rem}
+.about-body{max-width:47ch;padding-right:1.15rem;border-right:1px solid var(--line)}
+.about-body p{margin:.55rem 0;color:var(--ink-2);font-size:1rem}
+.about-body p:first-child{color:var(--ink)}
+
+/* اللي اتغير في النسخة */
+.log{margin:.2rem 0 0;padding:0;list-style:none;max-width:56ch;font-size:.95rem;color:var(--ink-2)}
+.log li{position:relative;margin:.4rem 0;padding-right:1.05rem}
+.log li::before{content:"—";position:absolute;right:0;color:#c2bdb3}
 
 /* المميزات */
 .feat{margin:0;padding:0;list-style:none;max-width:58ch}
