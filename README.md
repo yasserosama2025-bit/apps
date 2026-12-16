@@ -24,10 +24,7 @@
 
 ## صور الشاشات
 
-كل صفحة تطبيق فيها تلات إطارات فاضية مكتوب عليها «لقطة شاشة». عشان تحط صورة:
-
-1. حط الصور في `assets/screens/<اسم التطبيق>/` بأسماء `1.png`, `2.png`, `3.png`.
-2. في صفحة التطبيق، بدّل السطر اللي مكتوب فيه `<div class="shot">لقطة شاشة</div>` بالسطر اللي في الكومنت فوقه.
+صفحة Swift Share فيها معرض بثلاث صور في `assets/screens/swift/` (ملفات webp). باقي صفحات التطبيقات من غير معرض لحد ما تبقى فيه صور حقيقية.
 
 ## تحديث نسخة تطبيق
 
@@ -41,4 +38,4 @@
 - StreamMax 4.4: https://github.com/yasserosama2025-bit/streammax/releases/download/v44/23-StreamMax-v44.apk
 - Remote Stream 3.2: https://github.com/yasserosama2025-bit/streammax/releases/download/remote-v14/26-RemoteStream-v14.apk
 - Kido Toons 5.4: https://github.com/yasserosama2025-bit/kido-toons/releases/download/v5.4/KidoToons-5.4.apk
-- Swift 1.0: https://github.com/yasserosama2025-bit/swift-share/releases/download/v1.0/Swift-1.0.apk
+- Swift Share 2.6: https://github.com/yasserosama2025-bit/swift-share/releases/download/v2.6/SwiftShare-2.6.apk
