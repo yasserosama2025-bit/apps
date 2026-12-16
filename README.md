@@ -6,7 +6,7 @@
 
 - `index.html` — الصفحة الرئيسية: قائمة التطبيقات (متاح للتحميل + قريباً) وطريقة التثبيت.
 - `streammax.html`, `swift.html`, `kido-toons.html`, `remote-stream.html` — تطبيقات ليها نسخة تنزّل.
-- `ydm.html`, `tahdeethy.html`, `miraplayer.html` — تطبيقات لسه من غير نسخة منشورة (مكتوب فيها «قريباً»).
+- `ydm.html`, `tahdeethy.html` — تطبيقات لسه من غير نسخة منشورة (مكتوب فيها «قريباً»).
 - `assets/style.css` — كل التنسيق.
 - `assets/screens/<اسم التطبيق>/` — مكان صور الشاشات.
 - `404.html` — صفحة اللينك الغلط.
